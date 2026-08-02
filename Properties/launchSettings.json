@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SolutionAnalyzer": {
+      "commandName": "Project",
+      "commandLineArgs": "<PATH_TO_SOLUTION> <ENTRY_NAMESPACE> <ENTRY_FILE> <IS_PROPERTY_BOOLEAN> <ENTRY_MEMBER> <LLM_TYPE> <API_KEY_OR_EMPTY>"
+    }
+  }
+}
